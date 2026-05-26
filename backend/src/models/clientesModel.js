@@ -4,6 +4,14 @@ class ClientesModel {
   async showClientes() {
     const [rows] = await pool.execute("SELECT * FROM clientes;");
     return rows;
+    // return new Promise((resolve, reject) => {
+    //   pool.execute("SELECT * FROM clientes;", (error, result) => {
+    //     if (error) return reject("error no db");
+    //     console.log(error);
+
+    //     return resolve(result);
+    //   });
+    // });
   }
 
   async getClienteByEmail(email) {
