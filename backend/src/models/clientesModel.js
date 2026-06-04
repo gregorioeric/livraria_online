@@ -7,10 +7,14 @@ class ClientesModel {
     // return new Promise((resolve, reject) => {
     //   pool.execute("SELECT * FROM clientes;", (error, result) => {
     //     if (error) return reject("error no db");
-    //     console.log(error);
+    //     console.log(result);
 
     //     return resolve(result);
     //   });
+    // });
+
+    // pool.execute("SELECT * FROM clientes;").then((result) => {
+    //   return result;
     // });
   }
 
